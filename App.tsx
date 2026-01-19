@@ -55,7 +55,7 @@ const App: React.FC = () => {
   const renderHome = () => (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-zaytoon-900">
+      <section className="relative min-h-[90vh] flex items-center pt-20 pb-24 overflow-hidden bg-zaytoon-900">
         <div className="absolute inset-0 opacity-30">
           <img 
             src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=2000" 
