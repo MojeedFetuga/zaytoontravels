@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zaytoon Travels and Tours</title>
+    <title>Zaytoon Global Services | Professional Diaspora Solutions</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
     <script>
@@ -12,45 +12,63 @@
           extend: {
             colors: {
               zaytoon: {
-                50: '#f4f7f4',
-                100: '#e3ebe3',
-                200: '#c5d8c5',
-                300: '#9cb89c',
-                400: '#759975',
-                500: '#557c55', // Primary Olive
-                600: '#426242',
-                700: '#364f36',
-                800: '#2d3f2d',
-                900: '#263526',
+                50: '#f2f7f2',
+                100: '#e1ede1',
+                500: '#1b4332', // Deep Trusted Green
+                600: '#143427',
+                900: '#0a1d16',
+              },
+              gold: {
+                50: '#fbf8f1',
+                400: '#d4af37', // Classic Gold
+                500: '#c5a059', // Muted Premium Gold
+                600: '#a6874a',
               },
               sand: {
-                50: '#fbf9f5',
-                100: '#f5f0e6',
-                500: '#d4c5a3',
+                50: '#f9f6f0',
+                100: '#f2eee3',
               }
             },
             fontFamily: {
               sans: ['"Plus Jakarta Sans"', 'sans-serif'],
               serif: ['"Playfair Display"', 'serif'],
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.6s ease-out forwards',
+              'float': 'float 3s ease-in-out infinite',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
             }
           }
         }
       }
     </script>
     <style>
-      /* Custom scrollbar for a premium feel */
+      body {
+        scroll-behavior: smooth;
+      }
       ::-webkit-scrollbar {
-        width: 8px;
+        width: 6px;
       }
       ::-webkit-scrollbar-track {
-        background: #f1f1f1;
+        background: #f9f6f0;
       }
       ::-webkit-scrollbar-thumb {
-        background: #9cb89c;
-        border-radius: 4px;
+        background: #c5a059;
+        border-radius: 10px;
       }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #557c55;
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
       }
     </style>
   <script type="importmap">
@@ -65,7 +83,7 @@
 }
 </script>
 </head>
-  <body class="bg-sand-50 text-slate-800 antialiased selection:bg-zaytoon-200 selection:text-zaytoon-900">
+  <body class="bg-sand-50 text-slate-900 antialiased">
     <div id="root"></div>
   </body>
 </html>
